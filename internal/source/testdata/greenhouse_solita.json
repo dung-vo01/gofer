@@ -1,0 +1,105 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://www.solita.fi/positions/?gh_jid=7785554003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 5786463003,
+      "location": { "name": "Helsinki, Lahti, Oulu, Tampere, Turku" },
+      "metadata": null,
+      "id": 7785554003,
+      "updated_at": "2026-12-15T05:53:43-05:00",
+      "requisition_id": "689",
+      "title": "AI Engineer",
+      "company_name": "Solita",
+      "first_published": "2026-06-25T08:34:49-04:00",
+      "language": "fi",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://www.solita.fi/positions/?gh_jid=7526223003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "internal_job_id": 5677648003,
+      "location": { "name": "Helsinki, Lahti, Tampere, Turku, Oulu" },
+      "metadata": null,
+      "id": 7526223003,
+      "updated_at": "2026-11-05T01:54:44-05:00",
+      "requisition_id": "606",
+      "title": "AI Full-Stack Developer",
+      "company_name": "Solita",
+      "first_published": "2025-11-12T05:38:02-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://www.solita.fi/positions/?gh_jid=7628511003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4273484003,
+      "location": {
+        "name": "Helsinki, Lahti, Oulu, Tampere, Turku"
+      },
+      "metadata": null,
+      "id": 7628511003,
+      "updated_at": "2026-12-10T07:42:44-05:00",
+      "requisition_id": "35",
+      "title": "Kokenut Node.js-kehittäjä",
+      "company_name": "Solita",
+      "first_published": "2026-02-11T13:09:41-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "https://www.solita.fi/positions/?gh_jid=7574706003",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 4907479003,
+      "location": {
+        "name": "Frederiksberg"
+      },
+      "metadata": null,
+      "id": 7574706003,
+      "updated_at": "2026-12-10T06:54:10-05:00",
+      "requisition_id": "434",
+      "title": "Senior Data Engineer, Frederiksberg",
+      "company_name": "Solita",
+      "first_published": "2025-12-30T08:47:23-05:00",
+      "language": "en",
+      "application_deadline": null
+    }
+  ],
+  "meta": { "total": 4 }
+}
